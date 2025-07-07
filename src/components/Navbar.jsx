@@ -21,7 +21,7 @@ export default function Navbar() {
   return (
     <nav className="fixed w-full top-0 z-50 bg-bg text-text shadow-md">
       <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-        <div className="text-xl font-semibold">My Portfolio</div>
+        <div className="text-xl font-semibold">Kanavpreet Singh</div>
         <ul className="hidden md:flex space-x-8 font-medium">
           {navItems.map((item) => (
             <li key={item.name}>
