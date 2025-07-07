@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0A192F;          /* dark navy blue */
+  --color-text: #F8F8FF;        /* ghost white */
+  --color-accent: #64FFDA;      /* cyan/teal for hover or buttons */
+}
