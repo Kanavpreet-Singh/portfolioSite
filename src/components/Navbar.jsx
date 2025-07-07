@@ -14,8 +14,8 @@ export default function Navbar() {
   const navItems = [
     { name: "About", href: "#about" },
     { name: "Projects", href: "#projects" },
-    
     { name: "Contact", href: "#contact" },
+    { name: "Resume", href: "https://drive.google.com/file/d/1KQ6ztkf201xMdKNYKzTnK-GAsZZ22GB_/view?usp=drive_link", external: true },
   ];
 
   return (
@@ -25,7 +25,12 @@ export default function Navbar() {
         <ul className="hidden md:flex space-x-8 font-medium">
           {navItems.map((item) => (
             <li key={item.name}>
-              <a href={item.href} onClick={closeMenu} className="hover:text-accent transition">
+              <a
+                href={item.href}
+                onClick={closeMenu}
+                className="hover:text-accent transition"
+                {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+              >
                 {item.name}
               </a>
             </li>
@@ -50,7 +55,12 @@ export default function Navbar() {
           <ul className="flex flex-col space-y-4 font-medium">
             {navItems.map((item) => (
               <li key={item.name}>
-                <a href={item.href} onClick={closeMenu} className="block hover:text-accent transition">
+                <a
+                  href={item.href}
+                  onClick={closeMenu}
+                  className="block hover:text-accent transition"
+                  {...(item.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                >
                   {item.name}
                 </a>
               </li>
