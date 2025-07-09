@@ -1,5 +1,5 @@
 import React from "react";
-import meImg from "../assets/me.jpg";
+import meImg from "../assets/me.png";
 
 export default function AboutMe() {
   return (
