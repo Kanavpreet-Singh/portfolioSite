@@ -4,7 +4,7 @@ export default function Skills() {
   const skills = [
     {
       category: "Languages",
-      items: ["C", "C++", "Python", "JavaScript"],
+      items: ["C", "C++", "Python", "JavaScript","TypeScript"],
     },
     {
       category: "Computer Fundamentals",
@@ -27,6 +27,11 @@ export default function Skills() {
         "MongoDB",
         "ReactJS",
         "TailwindCSS",
+        "NextJS",
+        
+        "PostgreSQL",
+        "Prisma ORM",
+
       ],
     },
     {

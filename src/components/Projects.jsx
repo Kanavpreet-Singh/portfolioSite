@@ -2,6 +2,7 @@ import React from "react";
 import ProjectCard from "./ProjectCard";
 import drivewiseImg from "../assets/drivewise.jpeg";
 import wanderlustimg from "../assets/wanderlust.png";
+import storevisionimg from "../assets/storevisionimg.jpeg";
 import brieflensimg from "../assets/brieflens.jpeg";
 import egovimg from "../assets/egov.png";
 import ssgame from "../assets/ssgame.png"
@@ -15,6 +16,15 @@ const projects = [
     githubLink: "https://github.com/Kanavpreet-Singh/DriveWise",
     liveDemoLink: "https://drive-wise-seven.vercel.app/",
     showLiveDemo: true,
+  },
+  {
+    title: "StoreVision",
+    description:
+      "A website made using NextJS to help business owners find best locations for opening their new stores.",
+    imageSrc: storevisionimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/StoreVisionNew",
+    liveDemoLink: "",
+    showLiveDemo: false,
   },
   {
     title: "Wanderlust",
