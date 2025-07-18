@@ -7,6 +7,7 @@ import "swiper/css/pagination";
 import pwoclogo from "../assets/pwoc.png"
 import jeelogo from "../assets/jee.png"
 import ffflogo from "../assets/fff.png"
+import leetcodelogo from "../assets/leetcode.png"
 const achievements = [
   {
     icon: pwoclogo,
@@ -14,6 +15,13 @@ const achievements = [
     description:
       "Secured 2nd position in PEC Winter of Code 2025 — a month long annual open-source coding event organized by PEC ACM CSS, where contributors collaborate on diverse open-source projects.",
   },
+  {
+    icon: leetcodelogo,
+    title: "Top 15% @Leetcode",
+    description:
+      "After attending 15+ contests as of now, I was able to obtain highest rating of 1669 on Leetcode",
+  },
+
   {
     icon: ffflogo,
     title: "Fastest Frontend First",
