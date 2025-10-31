@@ -36,7 +36,7 @@ export default function Skills() {
     },
     {
       category: "Machine Learning",
-      items: ["Regressi", "Classification", "ML Basics"],
+      items: ["Regress", "Classification", "ML Basics"],
     },
     {
       category: "Tools",
