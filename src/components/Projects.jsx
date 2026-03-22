@@ -5,8 +5,6 @@ import wanderlustimg from "../assets/wanderlust.png";
 import storevisionimg from "../assets/storevisionimg.jpeg";
 import brieflensimg from "../assets/brieflens.jpeg";
 import egovimg from "../assets/egov.png";
-import ssgame from "../assets/ssgame.png"
-import wa from "../assets/weatherapp.png"
 const projects = [
   {
     title: "DriveWise",
@@ -50,24 +48,6 @@ const projects = [
       "A web app for raising and discussing local civic issues like road damage, drainage problems, and neighborhood concerns.",
     imageSrc: egovimg,
     githubLink: "https://github.com/Kanavpreet-Singh/E-Governance",
-    liveDemoLink: "",
-    showLiveDemo: false,
-  },
-  {
-    title: "Simon Says Game",
-    description:
-      "A memory-based Simon Says game built with interactive color patterns to test user focus and recall.",
-    imageSrc: ssgame,
-    githubLink: "https://github.com/Kanavpreet-Singh/simon-says-game",
-    liveDemoLink: "",
-    showLiveDemo: false,
-  },
-  {
-    title: "React Weather App",
-    description:
-      "A React-based weather app that shows current weather and forecasts using real-time data.",
-    imageSrc: wa,
-    githubLink: "https://github.com/Kanavpreet-Singh/Weather-App",
     liveDemoLink: "",
     showLiveDemo: false,
   },

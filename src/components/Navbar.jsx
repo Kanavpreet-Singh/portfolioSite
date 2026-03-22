@@ -20,8 +20,7 @@ export default function Navbar() {
 
   return (
     <nav className="fixed w-full top-0 z-50 bg-bg text-text shadow-md">
-      <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-        <div className="text-xl font-semibold">Kanavpreet Singh</div>
+      <div className="relative max-w-6xl mx-auto px-6 py-4 flex justify-center items-center">
         <ul className="hidden md:flex space-x-8 font-medium">
           {navItems.map((item) => (
             <li key={item.name}>
@@ -36,7 +35,7 @@ export default function Navbar() {
             </li>
           ))}
         </ul>
-        <div className="md:hidden">
+        <div className="md:hidden absolute right-6">
           <button onClick={toggleMenu} className="focus:outline-none text-accent">
             {menuOpen ? (
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

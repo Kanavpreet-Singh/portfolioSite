@@ -35,20 +35,27 @@ export default function Skills() {
       ],
     },
     {
-      category: "Machine Learning",
-      items: ["Regression", "Classification", "ML Basics"],
+      category: "AI Frameworks",
+      items: [
+        "LangChain",
+        "LangGraph",
+        "LangSmith",
+        "MCP",
+        "RAG",
+        "Vector Databases",
+      ],
     },
     {
       category: "Tools",
       items: ["VSCode", "Git", "GitHub", "Jupyter Notebook", "Postman"],
     },
     {
-      category: "Soft Skills",
+      category: "DevOps",
       items: [
-        "Communication",
-        "Team Leadership",
-        "Event Management & Organizing",
-        "Content Writing",
+        "SSH",
+        "Docker",
+        "AWS EC2",
+        "GCP",
       ],
     },
   ];
