@@ -13,13 +13,13 @@ import neurocareimg from "../assets/neurocare.png";
 import jobtrackimg from "../assets/jobtrack.png";
 const projects = [
   {
-    title: "JobTrack MCP",
+    title: "DriveWise",
     description:
-      "An MCP (Model Context Protocol) server for tracking job applications — statuses, interview/OA dates, and reminders — exposing 10 tools any MCP client can call, including Claude Desktop and SaathiX. Postgres-backed with per-user isolation, argon2-hashed passwords and API-key auth scoping every request; migrations run automatically on container boot, so the entire stack starts with one docker compose command. Became SaathiX's first read-write integration, gated by a human-in-the-loop confirmation step before any write executes. TypeScript, Node.js, Express, Zod, PostgreSQL, Drizzle ORM, Docker.",
-    imageSrc: jobtrackimg,
-    githubLink: "https://github.com/Kanavpreet-Singh/JobTrack-MCP-Server",
-    liveDemoLink: "",
-    showLiveDemo: false,
+      "A full-stack marketplace for buying and selling second-hand cars. Dealers list vehicles with images; customers browse, chat with sellers in real time, and estimate prices with an ML model. Features dual profiles, Socket.IO chat, an EMI calculator, location-based listings via MongoDB geospatial queries, email OTP auth, JWT route protection and Cloudinary uploads. React, Tailwind, Node.js, Express, MongoDB, Python.",
+    imageSrc: drivewiseImg,
+    githubLink: "https://github.com/Kanavpreet-Singh/DriveWise",
+    liveDemoLink: "https://drive-wise-seven.vercel.app/",
+    showLiveDemo: true,
   },
   {
     title: "LuminaHire",
@@ -33,9 +33,18 @@ const projects = [
   {
     title: "SaathiX",
     description:
-      "A multi-tenant voice AI agent that reasons across a user's GitHub, Gmail, Calendar, Drive, JobTrack and web search in a single response — and for Calendar and JobTrack, can act: creating events and logging job applications through a LangGraph human-in-the-loop confirmation gate before anything actually executes. Built on the Model Context Protocol, where each user's agent and tool access is assembled at runtime from their own encrypted tokens. Cut LLM cost 75% (~40,600 → ~10,400 tokens per call) after profiling showed tool schemas were ~82% of every request. Python, FastAPI, LangGraph, MCP, React, TypeScript, OAuth2.",
+      "A multi-tenant voice AI agent that reasons across a user's GitHub, Gmail, Calendar, Drive, JobTrack and web search in a single response — and for Calendar and JobTrack, can act: creating events and logging job applications through a LangGraph human-in-the-loop confirmation gate before anything actually executes. Built on the Model Context Protocol, where each user's agent and tool access is assembled at runtime from their own encrypted tokens. Python, FastAPI, LangGraph, MCP, React, TypeScript, OAuth2.",
     imageSrc: saathiximg,
     githubLink: "https://github.com/Kanavpreet-Singh/SaathiX-Voice-Agent-",
+    liveDemoLink: "",
+    showLiveDemo: false,
+  },
+  {
+    title: "JobTrack MCP",
+    description:
+      "An MCP (Model Context Protocol) server for tracking job applications — statuses, interview/OA dates, and reminders — exposing 10 tools any MCP client can call, including Claude Desktop and SaathiX. Postgres-backed with per-user isolation, argon2-hashed passwords and API-key auth scoping every request; migrations run automatically on container boot, so the entire stack starts with one docker compose command. Became SaathiX's first read-write integration, gated by a human-in-the-loop confirmation step before any write executes. TypeScript, Node.js, Express, Zod, PostgreSQL, Drizzle ORM, Docker.",
+    imageSrc: jobtrackimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/JobTrack-MCP-Server",
     liveDemoLink: "",
     showLiveDemo: false,
   },
@@ -65,15 +74,6 @@ const projects = [
     githubLink: "https://github.com/Kanavpreet-Singh/group3",
     liveDemoLink: "",
     showLiveDemo: false,
-  },
-  {
-    title: "DriveWise",
-    description:
-      "A full-stack marketplace for buying and selling second-hand cars. Dealers list vehicles with images; customers browse, chat with sellers in real time, and estimate prices with an ML model. Features dual profiles, Socket.IO chat, an EMI calculator, location-based listings via MongoDB geospatial queries, email OTP auth, JWT route protection and Cloudinary uploads. React, Tailwind, Node.js, Express, MongoDB, Python.",
-    imageSrc: drivewiseImg,
-    githubLink: "https://github.com/Kanavpreet-Singh/DriveWise",
-    liveDemoLink: "https://drive-wise-seven.vercel.app/",
-    showLiveDemo: true,
   },
   {
     title: "StoreVision",
