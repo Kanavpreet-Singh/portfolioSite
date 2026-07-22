@@ -13,6 +13,7 @@ export default function Navbar() {
 
   const navItems = [
     { name: "About", href: "#about" },
+    { name: "Experience", href: "#experience" },
     { name: "Projects", href: "#projects" },
     { name: "Contact", href: "#contact" },
     { name: "Resume", href: "https://drive.google.com/file/d/1KQ6ztkf201xMdKNYKzTnK-GAsZZ22GB_/view?usp=drive_link", external: true },

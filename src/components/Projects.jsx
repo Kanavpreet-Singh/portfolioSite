@@ -5,11 +5,61 @@ import wanderlustimg from "../assets/wanderlust.png";
 import storevisionimg from "../assets/storevisionimg.jpeg";
 import brieflensimg from "../assets/brieflens.jpeg";
 import egovimg from "../assets/egov.png";
+import luminahireimg from "../assets/luminahire.png";
+import saathiximg from "../assets/saathix.png";
+import excalidrawimg from "../assets/excalidraw.png";
+import certifyimg from "../assets/certify.png";
+import neurocareimg from "../assets/neurocare.png";
 const projects = [
+  {
+    title: "LuminaHire",
+    description:
+      "An agentic hiring platform that researches candidates instead of keyword-matching them. A supervised four-agent LangGraph pipeline gathers evidence from 15+ public platforms, scores fit with citations, and writes a recruiter-facing hiring memo — human-in-the-loop at every stage. Matching runs on PostgreSQL + pgvector with 1536-d embeddings. Next.js 16, React 19, TypeScript, FastAPI, LangGraph, Docker, GitHub Actions → GHCR → EC2.",
+    imageSrc: luminahireimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/LuminaHire",
+    liveDemoLink: "https://luminahire.tech/",
+    showLiveDemo: true,
+  },
+  {
+    title: "SaathiX",
+    description:
+      "A multi-tenant voice AI agent that reasons across a user's GitHub, Gmail, Calendar, Drive and web search in a single response. Built on LangGraph with the Model Context Protocol, where each user's agent is assembled at runtime from their own encrypted OAuth tokens. Cut LLM cost 75% (~40,600 → ~10,400 tokens per call) after profiling showed tool schemas were ~82% of every request. Python, FastAPI, LangGraph, MCP, React, TypeScript, OAuth2.",
+    imageSrc: saathiximg,
+    githubLink: "https://github.com/Kanavpreet-Singh/SaathiX-Voice-Agent-",
+    liveDemoLink: "",
+    showLiveDemo: false,
+  },
+  {
+    title: "Excalidraw Clone",
+    description:
+      "A real-time collaborative whiteboard in a Turborepo monorepo. Next.js canvas frontend with a Node.js backend handling rooms, drawing events and WebSocket connections, so users can create, move and erase shapes together live. NextAuth for sessions, PostgreSQL for users, rooms and persisted drawing metadata. Deployed to AWS EC2 on a custom domain with SSH-based CI/CD.",
+    imageSrc: excalidrawimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/excalidraw-clone",
+    liveDemoLink: "",
+    showLiveDemo: false,
+  },
+  {
+    title: "CertiFy",
+    description:
+      "A blockchain-based platform for designing, issuing and verifying tamper-proof digital certificates using AI-powered OCR, cryptographic hashing and on-chain deployment. Built the dashboards in Next.js and React, secure auth with NextAuth, MongoDB via Prisma ORM, and an ML pipeline that detects tampering between two uploaded certificates by identifying altered regions.",
+    imageSrc: certifyimg,
+    githubLink: "https://github.com/A-k-s-h-a-t-G-u-p-t-a/CertiFy",
+    liveDemoLink: "",
+    showLiveDemo: false,
+  },
+  {
+    title: "NeuroCare",
+    description:
+      "An AI-powered mental health chatbot providing local, offline emotional support using Llama 3. Classifies messages into emotional categories with a fine-tuned BERT model and uses RAG with ChromaDB for student–counselor matching and appointment booking. React, Node.js, Express, Flask, Python, PostgreSQL, LangChain, HuggingFace Transformers.",
+    imageSrc: neurocareimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/group3",
+    liveDemoLink: "",
+    showLiveDemo: false,
+  },
   {
     title: "DriveWise",
     description:
-      "A car marketplace built with the MERN stack featuring real-time chat, ML price prediction, and secure user roles.",
+      "A full-stack marketplace for buying and selling second-hand cars. Dealers list vehicles with images; customers browse, chat with sellers in real time, and estimate prices with an ML model. Features dual profiles, Socket.IO chat, an EMI calculator, location-based listings via MongoDB geospatial queries, email OTP auth, JWT route protection and Cloudinary uploads. React, Tailwind, Node.js, Express, MongoDB, Python.",
     imageSrc: drivewiseImg,
     githubLink: "https://github.com/Kanavpreet-Singh/DriveWise",
     liveDemoLink: "https://drive-wise-seven.vercel.app/",
@@ -18,7 +68,7 @@ const projects = [
   {
     title: "StoreVision",
     description:
-      "A website made using NextJS to help business owners find best locations for opening their new stores.",
+      "A predictive location-analysis tool that helps businesses pick their next store site from geospatial data. Interactive heatmaps with React Leaflet, location-wise performance charts via Recharts, automatic order reassignment to the nearest active store, and inactive-store handling. Next.js with TypeScript, NextAuth GitHub auth, ShadCN and Tailwind, PostgreSQL through Prisma ORM.",
     imageSrc: storevisionimg,
     githubLink: "https://github.com/Kanavpreet-Singh/StoreVisionNew",
     liveDemoLink: "",

@@ -1,6 +1,7 @@
 import React from 'react'
 import Navbar from './components/Navbar'
 import AboutMe from './components/AboutMe'
+import Experience from './components/Experience'
 import Projects from './components/Projects'
 import CodingProfiles from './components/CodingProfiles'
 import Achievements from './components/Achievements'
@@ -20,6 +21,8 @@ export default function App() {
 
       <Navbar />
       <AboutMe />
+
+      <Experience/>
 
       <Skills/>
 

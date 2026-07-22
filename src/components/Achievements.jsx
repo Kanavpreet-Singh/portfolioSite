@@ -13,13 +13,25 @@ const achievements = [
     icon: pwoclogo,
     title: "Pec Winter of Code",
     description:
-      "Secured 2nd position in PEC Winter of Code 2025 — a month long annual open-source coding event organized by PEC ACM CSS, where contributors collaborate on diverse open-source projects.",
+      "Secured 2nd position out of 200+ participants in PEC Winter of Code 2025 — a month long annual open-source coding event organized by PEC ACM CSS, where contributors collaborate on diverse open-source projects.",
   },
   {
     icon: leetcodelogo,
     title: "Knight@Leetcode",
     description:
-      "Achieved Knight badge on LeetCode with top 6% rating and highest rating of 1874.",
+      "Ranked amongst the top 5% on LeetCode with a highest rating of 1886 (Knight Level). Solved 800+ problems on LeetCode and 1100+ across LeetCode and GeeksforGeeks.",
+  },
+  {
+    icon: null,
+    title: "Meta Hacker Cup 2025",
+    description:
+      "Qualified Round 1 of Meta Hacker Cup 2025, securing a rank of 4708 in the Human track.",
+  },
+  {
+    icon: null,
+    title: "Hacktoberfest 2025",
+    description:
+      "Contributor at Hacktoberfest 2025, ranked among the top 10,000 participants with 9 PRs merged.",
   },
 
   {
@@ -53,11 +65,22 @@ export default function Achievements() {
           {achievements.map((item, idx) => (
             <SwiperSlide key={idx}>
               <div className="bg-[#0F1E35] rounded-2xl p-10 flex flex-col items-center text-center shadow-xl">
-                <img
-                  src={item.icon}
-                  alt={item.title}
-                  className="w-20 h-20 object-contain mb-6"
-                />
+                {item.icon ? (
+                  <img
+                    src={item.icon}
+                    alt={item.title}
+                    className="w-20 h-20 object-contain mb-6"
+                  />
+                ) : (
+                  <div
+                    aria-hidden="true"
+                    className="w-20 h-20 mb-6 rounded-full flex items-center justify-center bg-accent/10 border border-accent/30"
+                  >
+                    <span className="text-3xl font-bold text-accent/80">
+                      {item.title.charAt(0)}
+                    </span>
+                  </div>
+                )}
                 <h3 className="text-xl font-semibold text-accent mb-4">{item.title}</h3>
                 <p className="text-sm md:text-base leading-relaxed">{item.description}</p>
               </div>

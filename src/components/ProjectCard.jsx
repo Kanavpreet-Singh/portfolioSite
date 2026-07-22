@@ -10,11 +10,22 @@ export default function ProjectCard({
 }) {
   return (
     <div className="bg-[#0F1E35] rounded-xl shadow-lg overflow-hidden flex flex-col max-w-sm w-full transition hover:shadow-2xl">
-      <img
-        src={imageSrc}
-        alt={title}
-        className="w-full h-48 object-contain"
-      />
+      {imageSrc ? (
+        <img
+          src={imageSrc}
+          alt={title}
+          className="w-full h-48 object-contain"
+        />
+      ) : (
+        <div
+          aria-hidden="true"
+          className="w-full h-48 flex items-center justify-center bg-[radial-gradient(circle_at_30%_30%,rgba(100,255,218,0.16),transparent_60%),radial-gradient(circle_at_75%_70%,rgba(56,189,248,0.14),transparent_55%)] border-b border-accent/20"
+        >
+          <span className="text-5xl font-bold text-accent/70 tracking-tight">
+            {title.charAt(0)}
+          </span>
+        </div>
+      )}
       <div className="p-6 flex flex-col flex-grow justify-between">
         <div>
           <h3 className="text-xl font-semibold text-accent mb-3">{title}</h3>
