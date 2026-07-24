@@ -11,6 +11,7 @@ import excalidrawimg from "../assets/excalidraw.png";
 import certifyimg from "../assets/certify.png";
 import neurocareimg from "../assets/neurocare.png";
 import jobtrackimg from "../assets/jobtrack.png";
+import creditguardimg from "../assets/creditguard.png";
 const projects = [
   {
     title: "DriveWise",
@@ -65,6 +66,15 @@ const projects = [
     githubLink: "https://github.com/A-k-s-h-a-t-G-u-p-t-a/CertiFy",
     liveDemoLink: "",
     showLiveDemo: false,
+  },
+  {
+    title: "CreditGuard",
+    description:
+      "An explainable credit-risk scoring system that predicts whether a loan applicant is likely to default and explains every decision in plain language. A full ML pipeline — leak-free preprocessing (scaling + one-hot encoding), model comparison across Logistic Regression, Decision Tree, Random Forest and a tuned XGBoost (RandomizedSearchCV + stratified CV), and class-imbalance handling — with per-prediction SHAP explanations aggregated back to human-readable features. Served via FastAPI and an animated React UI where you fill a real loan form and get a risk score with reasons. Python, scikit-learn, XGBoost, SHAP, FastAPI, React, Framer Motion.",
+    imageSrc: creditguardimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/CreditGuard",
+    liveDemoLink: "https://credit-guard-sigma.vercel.app/",
+    showLiveDemo: true,
   },
   {
     title: "NeuroCare",
