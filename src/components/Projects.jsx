@@ -6,6 +6,7 @@ import storevisionimg from "../assets/storevisionimg.jpeg";
 import brieflensimg from "../assets/brieflens.jpeg";
 import egovimg from "../assets/egov.png";
 import luminahireimg from "../assets/luminahire.png";
+import codebuddyimg from "../assets/codebuddy.png";
 import saathiximg from "../assets/saathix.png";
 import excalidrawimg from "../assets/excalidraw.png";
 import certifyimg from "../assets/certify.png";
@@ -30,6 +31,15 @@ const projects = [
     githubLink: "https://github.com/Kanavpreet-Singh/LuminaHire",
     liveDemoLink: "https://luminahire.tech/",
     showLiveDemo: true,
+  },
+  {
+    title: "CodeBuddy",
+    description:
+      "An agentic app builder: describe an app in one sentence and a three-stage LangGraph agent (planner, architect, coder) plans it, breaks it into tasks, and writes every file live on screen. Signed-in builds persist to Postgres; a Run mode boots the generated app in an isolated E2B sandbox with a real live preview, and an AI fix loop lets you describe a bug and have the agent patch its own code in place without touching unrelated files. Supports both Groq and OpenAI gpt-4o-mini with per-build token/cost tracking. Next.js 16, React 19, FastAPI, LangGraph, LangChain, PostgreSQL, Prisma, NextAuth, E2B.",
+    imageSrc: codebuddyimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/CodeBuddy",
+    liveDemoLink: "",
+    showLiveDemo: false,
   },
   {
     title: "SaathiX",
