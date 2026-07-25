@@ -1,5 +1,6 @@
 import React from "react";
 import ProjectCard from "./ProjectCard";
+import SectionHeading from "./SectionHeading";
 import drivewiseImg from "../assets/drivewise.jpeg";
 import wanderlustimg from "../assets/wanderlust.png";
 import storevisionimg from "../assets/storevisionimg.jpeg";
@@ -136,23 +137,25 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="min-h-screen px-6 py-20 bg-bg text-text">
+    <section id="projects" className="px-6 md:px-12 py-20">
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-3xl md:text-4xl font-bold text-accent mb-12 text-center">
-          Projects
-        </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+        <SectionHeading
+          index="04"
+          eyebrow="projects"
+          title="Things I've built"
+        />
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <ProjectCard
-            key={index}
-            title={project.title}
-            description={project.description}
-            imageSrc={project.imageSrc}
-            githubLink={project.githubLink}
-            liveDemoLink={project.liveDemoLink}
-            showLiveDemo={project.showLiveDemo}
+              key={index}
+              index={index}
+              title={project.title}
+              description={project.description}
+              imageSrc={project.imageSrc}
+              githubLink={project.githubLink}
+              liveDemoLink={project.liveDemoLink}
+              showLiveDemo={project.showLiveDemo}
             />
-
           ))}
         </div>
       </div>
