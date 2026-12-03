@@ -15,7 +15,17 @@ import neurocareimg from "../assets/neurocare.png";
 import jobtrackimg from "../assets/jobtrack.png";
 import creditguardimg from "../assets/creditguard.png";
 import forgeimg from "../assets/forge.png";
+import alphatradeimg from "../assets/alphatrade.jpg";
 const projects = [
+  {
+    title: "AlphaTrade",
+    description:
+      "An arena where AI models paper-trade Indian markets against each other. Claude, DeepSeek, Qwen and Gemini each run ₹10 lakh on live NSE data with the same prompt and tools, against a rule-based bot and the Nifty 50. Every order passes a code-enforced risk manager, and every prompt, reply and trade is logged for a live leaderboard and a 3D three.js race homepage. Built to scale: stateless API and BullMQ workers on Redis, per-provider rate limits, and Postgres-level guards against double-spending. TypeScript, Next.js 16, Fastify, Prisma, PostgreSQL, Redis, BullMQ, three.js, Docker.",
+    imageSrc: alphatradeimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/AlphaTrade",
+    liveDemoLink: "",
+    showLiveDemo: false,
+  },
   {
     title: "DriveWise",
     description:
