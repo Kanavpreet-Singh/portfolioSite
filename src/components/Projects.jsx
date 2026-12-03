@@ -14,6 +14,7 @@ import certifyimg from "../assets/certify.png";
 import neurocareimg from "../assets/neurocare.png";
 import jobtrackimg from "../assets/jobtrack.png";
 import creditguardimg from "../assets/creditguard.png";
+import forgeimg from "../assets/forge.png";
 const projects = [
   {
     title: "DriveWise",
@@ -32,6 +33,15 @@ const projects = [
     githubLink: "https://github.com/Kanavpreet-Singh/LuminaHire",
     liveDemoLink: "https://luminahire.tech/",
     showLiveDemo: true,
+  },
+  {
+    title: "FORGE",
+    description:
+      "An AI software-engineering agent inside VS Code: describe a task in plain language and it finds the relevant code, plans the change, edits multiple files, runs tests and shows every modification as a reviewable diff before anything touches disk. The agent loop runs on TrueForge with MCP tools, backed by a token-budgeted context engine, per-hunk accept/reject with undo, and automatic model fallback. Built for the TrueFoundry Forge-a-thon, Techfest IIT Bombay. TypeScript, VS Code Extension API, React, MCP, Tree-sitter, SQLite.",
+    imageSrc: forgeimg,
+    githubLink: "https://github.com/Aryan-en/QuantForge_IITB",
+    liveDemoLink: "",
+    showLiveDemo: false,
   },
   {
     title: "CodeBuddy",
