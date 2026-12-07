@@ -20,11 +20,11 @@ const projects = [
   {
     title: "AlphaTrade",
     description:
-      "An arena where AI models paper-trade Indian markets against each other. Claude, DeepSeek, Qwen and Gemini each run ₹10 lakh on live NSE data with the same prompt and tools, against a rule-based bot and the Nifty 50. Every order passes a code-enforced risk manager, and every prompt, reply and trade is logged for a live leaderboard and a 3D three.js race homepage. Built to scale: stateless API and BullMQ workers on Redis, per-provider rate limits, and Postgres-level guards against double-spending. TypeScript, Next.js 16, Fastify, Prisma, PostgreSQL, Redis, BullMQ, three.js, Docker.",
+      "An arena where AI models (Claude, DeepSeek, Qwen, Gemini) paper-trade Indian markets against each other on live NSE data, against a rule-based bot and the Nifty 50. Every order passes a code-enforced risk engine and fills with real Indian charges and slippage. Includes an event-driven backtester with no look-ahead bias, a stock screener with its own query language (lexer, parser, type checker), an options strategy builder with Black-Scholes Greeks, and limit/stop orders on a state machine. Stateless API and BullMQ workers on Redis, generated OpenAPI docs, Prometheus metrics. TypeScript, Next.js 16, three.js, Fastify, Prisma, PostgreSQL, Redis, Docker, Kubernetes.",
     imageSrc: alphatradeimg,
     githubLink: "https://github.com/Kanavpreet-Singh/AlphaTrade",
-    liveDemoLink: "",
-    showLiveDemo: false,
+    liveDemoLink: "https://alpha-trade-theta.vercel.app/",
+    showLiveDemo: true,
   },
   {
     title: "DriveWise",
