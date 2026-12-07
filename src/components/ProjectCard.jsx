@@ -29,11 +29,6 @@ export default function ProjectCard({
             </span>
           </div>
         )}
-        {showLiveDemo && (
-          <span className="absolute top-3 right-3 rounded-full border border-accent/40 bg-bg/80 px-2.5 py-1 font-mono text-[10px] font-medium text-accent backdrop-blur-sm">
-            ● Live
-          </span>
-        )}
       </div>
 
       <div className="flex flex-1 flex-col p-6">

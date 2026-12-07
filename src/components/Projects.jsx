@@ -18,15 +18,6 @@ import forgeimg from "../assets/forge.png";
 import alphatradeimg from "../assets/alphatrade.jpg";
 const projects = [
   {
-    title: "AlphaTrade",
-    description:
-      "An arena where AI models (Claude, DeepSeek, Qwen, Gemini) paper-trade Indian markets against each other on live NSE data, against a rule-based bot and the Nifty 50. Every order passes a code-enforced risk engine and fills with real Indian charges and slippage. Includes an event-driven backtester with no look-ahead bias, a stock screener with its own query language (lexer, parser, type checker), an options strategy builder with Black-Scholes Greeks, and limit/stop orders on a state machine. Stateless API and BullMQ workers on Redis, generated OpenAPI docs, Prometheus metrics. TypeScript, Next.js 16, three.js, Fastify, Prisma, PostgreSQL, Redis, Docker, Kubernetes.",
-    imageSrc: alphatradeimg,
-    githubLink: "https://github.com/Kanavpreet-Singh/AlphaTrade",
-    liveDemoLink: "https://alpha-trade-theta.vercel.app/",
-    showLiveDemo: true,
-  },
-  {
     title: "DriveWise",
     description:
       "A full-stack marketplace for buying and selling second-hand cars. Dealers list vehicles with images; customers browse, chat with sellers in real time, and estimate prices with an ML model. Features dual profiles, Socket.IO chat, an EMI calculator, location-based listings via MongoDB geospatial queries, email OTP auth, JWT route protection and Cloudinary uploads. React, Tailwind, Node.js, Express, MongoDB, Python.",
@@ -54,13 +45,22 @@ const projects = [
     showLiveDemo: false,
   },
   {
-    title: "CodeBuddy",
+    title: "Excalidraw Clone",
     description:
-      "An agentic app builder: describe an app in one sentence and a three-stage LangGraph agent (planner, architect, coder) plans it, breaks it into tasks, and writes every file live on screen. Signed-in builds persist to Postgres; a Run mode boots the generated app in an isolated E2B sandbox with a real live preview, and an AI fix loop lets you describe a bug and have the agent patch its own code in place without touching unrelated files. Supports both Groq and OpenAI gpt-4o-mini with per-build token/cost tracking. Next.js 16, React 19, FastAPI, LangGraph, LangChain, PostgreSQL, Prisma, NextAuth, E2B.",
-    imageSrc: codebuddyimg,
-    githubLink: "https://github.com/Kanavpreet-Singh/CodeBuddy",
+      "A real-time collaborative whiteboard in a Turborepo monorepo. Next.js canvas frontend with a Node.js backend handling rooms, drawing events and WebSocket connections, so users can create, move and erase shapes together live. NextAuth for sessions, PostgreSQL for users, rooms and persisted drawing metadata. Deployed to AWS EC2 on a custom domain with SSH-based CI/CD.",
+    imageSrc: excalidrawimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/excalidraw-clone",
     liveDemoLink: "",
     showLiveDemo: false,
+  },
+  {
+    title: "AlphaTrade",
+    description:
+      "An arena where AI models (Claude, DeepSeek, Qwen, Gemini) paper-trade Indian markets against each other on live NSE data, against a rule-based bot and the Nifty 50. Every order passes a code-enforced risk engine and fills with real Indian charges and slippage. Includes an event-driven backtester with no look-ahead bias, a stock screener with its own query language (lexer, parser, type checker), an options strategy builder with Black-Scholes Greeks, and limit/stop orders on a state machine. Stateless API and BullMQ workers on Redis, generated OpenAPI docs, Prometheus metrics. TypeScript, Next.js 16, three.js, Fastify, Prisma, PostgreSQL, Redis, Docker, Kubernetes.",
+    imageSrc: alphatradeimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/AlphaTrade",
+    liveDemoLink: "https://alpha-trade-theta.vercel.app/",
+    showLiveDemo: true,
   },
   {
     title: "SaathiX",
@@ -81,11 +81,11 @@ const projects = [
     showLiveDemo: false,
   },
   {
-    title: "Excalidraw Clone",
+    title: "CodeBuddy",
     description:
-      "A real-time collaborative whiteboard in a Turborepo monorepo. Next.js canvas frontend with a Node.js backend handling rooms, drawing events and WebSocket connections, so users can create, move and erase shapes together live. NextAuth for sessions, PostgreSQL for users, rooms and persisted drawing metadata. Deployed to AWS EC2 on a custom domain with SSH-based CI/CD.",
-    imageSrc: excalidrawimg,
-    githubLink: "https://github.com/Kanavpreet-Singh/excalidraw-clone",
+      "An agentic app builder: describe an app in one sentence and a three-stage LangGraph agent (planner, architect, coder) plans it, breaks it into tasks, and writes every file live on screen. Signed-in builds persist to Postgres; a Run mode boots the generated app in an isolated E2B sandbox with a real live preview, and an AI fix loop lets you describe a bug and have the agent patch its own code in place without touching unrelated files. Supports both Groq and OpenAI gpt-4o-mini with per-build token/cost tracking. Next.js 16, React 19, FastAPI, LangGraph, LangChain, PostgreSQL, Prisma, NextAuth, E2B.",
+    imageSrc: codebuddyimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/CodeBuddy",
     liveDemoLink: "",
     showLiveDemo: false,
   },
