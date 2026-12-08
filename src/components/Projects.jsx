@@ -16,6 +16,7 @@ import jobtrackimg from "../assets/jobtrack.png";
 import creditguardimg from "../assets/creditguard.png";
 import forgeimg from "../assets/forge.png";
 import alphatradeimg from "../assets/alphatrade.jpg";
+import kagewatchimg from "../assets/kagewatch.jpg";
 const projects = [
   {
     title: "DriveWise",
@@ -33,6 +34,15 @@ const projects = [
     imageSrc: luminahireimg,
     githubLink: "https://github.com/Kanavpreet-Singh/LuminaHire",
     liveDemoLink: "https://luminahire.tech/",
+    showLiveDemo: true,
+  },
+  {
+    title: "KageWatch",
+    description:
+      "A distributed uptime monitor that raises an incident only when checks agree, more than once. A scheduler claims due work with FOR UPDATE SKIP LOCKED, workers run SSRF-safe HTTP probes from BullMQ queues, and quorum verdicts drive an incident lifecycle with email, Slack and signed-webhook alerts from a Postgres outbox. Includes cron heartbeats, uptime objectives with error budgets, maintenance windows, public status pages, team roles and a REST API. TypeScript, Next.js 16, React 19, PostgreSQL, Drizzle ORM, Redis, BullMQ, Docker, GitHub Actions.",
+    imageSrc: kagewatchimg,
+    githubLink: "https://github.com/Kanavpreet-Singh/KageWatch-",
+    liveDemoLink: "https://kage-watch-iota.vercel.app/demo",
     showLiveDemo: true,
   },
   {
