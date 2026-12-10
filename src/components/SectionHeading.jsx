@@ -1,4 +1,5 @@
 import React from "react";
+import MagneticText from "./MagneticText";
 
 // Editorial, monospace-indexed heading shared across sections.
 // The `//` + index reads like a source-file marker — a nod to the subject.
@@ -14,9 +15,11 @@ export default function SectionHeading({ index, eyebrow, title, align = "left" }
         <span className="opacity-40"> — </span>
         {eyebrow}
       </p>
-      <h2 className="mt-3 font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-text">
-        {title}
-      </h2>
+      <MagneticText
+        as="h2"
+        text={title}
+        className="mt-3 font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-text"
+      />
       <div
         className={`mt-5 h-px w-24 bg-gradient-to-r from-accent to-transparent ${
           align === "center" ? "" : ""

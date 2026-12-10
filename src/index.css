@@ -204,6 +204,61 @@
   will-change: auto;
 }
 
+/* ───────── Magnetic headlines (MagneticText.jsx) ───────── */
+@property --flow {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+
+.magnetic {
+  position: relative; /* letters measure their offsets against the heading */
+}
+.magnetic-word {
+  display: inline-block;
+  white-space: nowrap; /* lines still break only between words */
+}
+.magnetic-letter {
+  display: inline-block;
+  white-space: pre;
+  transform-origin: 50% 70%;
+  backface-visibility: hidden;
+}
+
+/* Gradient headings: background-clip:text drops transformed children, so
+   each letter paints its own slice of the heading's gradient, aligned to
+   where it sits in the heading, and the "text-flow" drift is replayed via
+   a shared --flow value. Extra padding (cancelled by negative margin)
+   keeps descenders inside the painted area. */
+.magnetic-gradient {
+  /* Tailwind's --tw-gradient-* vars don't inherit; resolve them here into
+     a plain custom property, which does. */
+  --magnetic-gradient: linear-gradient(var(--tw-gradient-stops));
+  background-image: none !important;
+  animation: magnetic-flow 9s ease infinite;
+}
+.magnetic-gradient .magnetic-letter {
+  padding: 0.12em 0.06em 0.2em;
+  margin: -0.12em -0.06em -0.2em;
+  color: transparent;
+  background-image: var(--magnetic-gradient);
+  background-repeat: no-repeat;
+  background-size: calc(var(--hw) * 2.2) calc(var(--hh) * 2.2);
+  background-position: calc(-1 * var(--lx) - 1.2 * var(--hw) * var(--flow))
+    calc(-1 * var(--ly) - 0.6 * var(--hh));
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+@keyframes magnetic-flow {
+  0%,
+  100% {
+    --flow: 0;
+  }
+  50% {
+    --flow: 1;
+  }
+}
+
 /* Swiper controls tinted to the palette */
 .achievements-swiper .swiper-button-next,
 .achievements-swiper .swiper-button-prev {

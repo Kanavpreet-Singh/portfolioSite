@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import MagneticText from "./MagneticText";
 
 const skills = [
   "Problem Solving",
@@ -80,11 +81,12 @@ export default function AboutMe() {
               <span className="inline-block ml-2 motion-safe:animate-bounce">👋</span> I&apos;m
             </p>
 
-            <h1 className="mt-2 font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.05] tracking-tight text-flow bg-gradient-to-r from-text via-[#cffff4] to-accent bg-clip-text text-transparent">
-              Kanavpreet Singh
-              <br />
-              Khurana
-            </h1>
+            <MagneticText
+              as="h1"
+              gradient
+              text={"Kanavpreet Singh\nKhurana"}
+              className="mt-2 font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.05] tracking-tight text-flow bg-gradient-to-r from-text via-[#cffff4] to-accent bg-clip-text text-transparent"
+            />
 
             <p className="mt-6 text-xl sm:text-2xl font-semibold text-text/95">
               I build{" "}
@@ -172,9 +174,11 @@ export default function AboutMe() {
             <p className="font-mono text-xs sm:text-sm tracking-[0.2em] uppercase text-accent">
               <span className="opacity-50">//</span> 01 <span className="opacity-40">—</span> education
             </p>
-            <h2 className="mt-3 font-display text-3xl sm:text-4xl font-bold tracking-tight text-text">
-              Where I&apos;ve studied
-            </h2>
+            <MagneticText
+              as="h2"
+              text="Where I've studied"
+              className="mt-3 font-display text-3xl sm:text-4xl font-bold tracking-tight text-text"
+            />
             <div className="mt-5 h-px w-24 bg-gradient-to-r from-accent to-transparent" />
           </div>
 
