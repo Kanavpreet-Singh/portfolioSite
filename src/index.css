@@ -197,7 +197,8 @@
 }
 
 /* Static / low-power version: drop the blurred, spinning ambience. */
-.sunset-scene[data-mode="static"] .sunset-ambient-spin {
+.sunset-scene[data-mode="static"] .sunset-ambient-spin,
+.sunset-scene[data-mode="lite"] .sunset-ambient-spin {
   display: none;
 }
 .sunset-scene[data-mode="static"] .sunset-sun {

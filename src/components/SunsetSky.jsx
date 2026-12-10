@@ -52,13 +52,31 @@ export default function SunsetSky() {
     measure();
 
     // Quantise progress so the theme tokens (which restyle the whole page)
-    // only change when there's a visible difference.
-    const STEPS = 400;
+    // only change when there's a visible difference. "lite" (slow device
+    // detected while scrolling) keeps the scroll sync but updates less often.
+    const STEPS = mode === "lite" ? 60 : 400;
     let lastStep = -1;
     let frame = 0;
 
-    const render = () => {
+    // Watchdog: time only consecutive scroll-driven frames — never page
+    // load or idle time — and only act on sustained slowness. It drops to
+    // "lite", which stays where the visitor is, so the scene never jumps.
+    let slowFrames = 0;
+    let sampled = 0;
+    let lastRender = 0;
+    const watch = (now) => {
+      if (mode !== "live" || sampled >= 60) return;
+      const gap = now - lastRender;
+      lastRender = now;
+      if (gap > 150) return; // a new scroll gesture, not a frame interval
+      sampled++;
+      if (gap > 50) slowFrames++;
+      if (sampled === 60 && slowFrames > 42) setMode("lite");
+    };
+
+    const render = (now) => {
       frame = 0;
+      if (now) watch(now);
       const step = Math.round((window.scrollY / maxScroll) * STEPS);
       if (step === lastStep) return;
       lastStep = step;
@@ -73,22 +91,6 @@ export default function SunsetSky() {
       schedule();
     };
 
-    // Watchdog: if scroll-driven frames are consistently slow, drop to the
-    // static frame instead of making scrolling janky.
-    let slowFrames = 0;
-    let sampled = 0;
-    let last = 0;
-    const probe = (t) => {
-      if (last) {
-        if (t - last > 34) slowFrames++;
-        sampled++;
-      }
-      last = t;
-      if (sampled < 90) requestAnimationFrame(probe);
-      else if (slowFrames / sampled > 0.5) setMode("static");
-    };
-    const probeId = requestAnimationFrame(probe);
-
     render();
     window.addEventListener("scroll", schedule, { passive: true });
     window.addEventListener("resize", onResize, { passive: true });
@@ -98,8 +100,6 @@ export default function SunsetSky() {
 
     return () => {
       cancelAnimationFrame(frame);
-      cancelAnimationFrame(probeId);
-      sampled = Infinity;
       window.removeEventListener("scroll", schedule);
       window.removeEventListener("resize", onResize);
       ro?.disconnect();
