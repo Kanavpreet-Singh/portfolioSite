@@ -204,6 +204,18 @@
   will-change: auto;
 }
 
+/* ───────── Pond ripples (PondRipples.jsx) — static fallback ─────────
+   A faint, still set of rings resting low on the "water", in the accent. */
+.pond-static {
+  background: repeating-radial-gradient(
+    circle at 22% 92%,
+    transparent 0 34px,
+    color-mix(in srgb, var(--color-accent) 9%, transparent) 34px 35px
+  );
+  mask-image: radial-gradient(circle at 22% 92%, #000 0, transparent 260px);
+  -webkit-mask-image: radial-gradient(circle at 22% 92%, #000 0, transparent 260px);
+}
+
 /* ───────── Magnetic headlines (MagneticText.jsx) ───────── */
 @property --flow {
   syntax: "<number>";

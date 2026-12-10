@@ -9,6 +9,7 @@ import Contact from "./components/Contact";
 import Skills from "./components/Skills";
 import Footer from "./components/Footer";
 import SunsetSky from "./components/SunsetSky";
+import PondRipples from "./components/PondRipples";
 
 export default function App() {
   // Single observer reveals any element tagged `.reveal` as it scrolls in.
@@ -36,6 +37,7 @@ export default function App() {
   return (
     <div className="relative min-h-screen text-text overflow-x-hidden">
       <SunsetSky />
+      <PondRipples />
 
       <Navbar />
 
